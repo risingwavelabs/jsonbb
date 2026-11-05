@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-use criterion::{criterion_group, criterion_main, BatchSize, Criterion};
+use criterion::{BatchSize, Criterion, criterion_group, criterion_main};
 use jsonbb::ValueRef;
 use simd_json::prelude::{ValueArrayAccess, ValueAsMutContainer, ValueObjectAccess};
 

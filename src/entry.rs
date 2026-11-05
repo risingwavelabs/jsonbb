@@ -51,11 +51,7 @@ impl Entry {
     }
 
     pub const fn bool(b: bool) -> Self {
-        if b {
-            Self::true_()
-        } else {
-            Self::false_()
-        }
+        if b { Self::true_() } else { Self::false_() }
     }
 
     pub const fn number(offset: usize) -> Self {
