@@ -448,6 +448,14 @@ impl<W: AsRef<[u8]>> Builder<W> {
             container_starts_length: self.container_starts.len(),
         }
     }
+
+    /// Returns the number of bytes written to the internal buffer so far.
+    ///
+    /// A value takes more bytes once its arrays and objects are ended and it is finished.
+    #[doc(hidden)]
+    pub fn buffer_len(&self) -> usize {
+        self.buffer.as_ref().len()
+    }
 }
 
 impl Builder<Vec<u8>> {

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Add `Builder::buffer_len` to report the bytes written so far.
+
 ## [0.2.4] - 2026-11-05
 
 ### Changed
